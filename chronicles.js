@@ -12,6 +12,7 @@ const CHRONICLES = [
     essayId: 'essay-before-dawn',
     poemId: 'poem-before-dawn',
     cartoonSrc: 'images/cartoon_rc_12.png',
+    newsletterImage: 'images/newsletter_rc_12.jpg',
     accent: '#3d4a6b',
     isArticleOfTheWeek: true,
   },

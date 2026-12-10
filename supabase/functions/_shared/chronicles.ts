@@ -12,10 +12,19 @@ export const CHRONICLES: Chronicle[] = [
     id: 'before-dawn',
     title: 'Before Dawn: The Quiet War Between Intention and Comfort',
     series: 'Relationship Chronicles 12',
+    newsletterImage: 'images/newsletter_rc_12.jpg',
+    // Newsletter body from sources/before-dawn.txt
     excerpts: [
-      'Many of us fall asleep with ambitious plans for tomorrow, only to discover at sunrise that the comfort of the present can be far more persuasive than the promises we made the night before.',
-      'Waking early is both a source of frustration and an unexpected gift. It requires leaving warmth, rest, and familiarity in exchange for effort, uncertainty, and discipline. Yet within those quiet hours before the world awakens, we often find something increasingly rare: uninterrupted time, clarity of thought, and space to reconnect with ourselves.',
-      'The value of rising early is not found in perfection or productivity alone. It is found in the repeated choice to begin, even when motivation is absent. Through countless mornings of resistance, setbacks, and fresh starts, we gradually discover that discipline is not the enemy of freedom but one of its greatest sources. The struggle may never fully disappear, but neither do the small victories that accumulate with each dawn, quietly shaping the person we are becoming.',
+      'Hello friends,',
+      "Every evening, we make promises to our future selves. Tomorrow we'll wake up earlier. Exercise. Write. Reflect. Tomorrow will be different.",
+      'Then morning arrives. The alarm rings. The bed feels warmer. Comfort begins making its case.',
+      'Most of us know this quiet battle. It is rarely about the alarm clock itself. It is about the choice between comfort and possibility.',
+      'The reward for rising early is not simply productivity. It is the gift of uninterrupted time. A few quiet moments before emails, notifications, and responsibilities begin competing for our attention.',
+      'Of course, not every morning goes according to plan. Some mornings we oversleep. Some mornings we hit snooze. That is okay. The goal is not perfection. The goal is returning.',
+      'Because discipline is not built by never missing a morning. It is built by beginning again.',
+      'And perhaps that is the hidden lesson of dawn. The victory is not waking up early. The victory is keeping a promise to yourself.',
+      "A question to sit with this week: What possibility might be waiting for you on the other side of tomorrow's alarm clock?",
+      'Until next week, A Thoughtful Hermit',
     ],
   },
   {
