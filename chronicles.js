@@ -1,6 +1,21 @@
 /** Newest first — index 0 is the initial focus. */
 const CHRONICLES = [
   {
+    id: 'before-dawn',
+    title: 'Before Dawn: The Quiet War Between Intention and Comfort',
+    excerpts: [
+      'Many of us fall asleep with ambitious plans for tomorrow, only to discover at sunrise that the comfort of the present can be far more persuasive than the promises we made the night before.',
+      'Waking early is both a source of frustration and an unexpected gift. It requires leaving warmth, rest, and familiarity in exchange for effort, uncertainty, and discipline. Yet within those quiet hours before the world awakens, we often find something increasingly rare: uninterrupted time, clarity of thought, and space to reconnect with ourselves.',
+      'The value of rising early is not found in perfection or productivity alone. It is found in the repeated choice to begin, even when motivation is absent. Through countless mornings of resistance, setbacks, and fresh starts, we gradually discover that discipline is not the enemy of freedom but one of its greatest sources.',
+    ],
+    series: 'Relationship Chronicles 12',
+    essayId: 'essay-before-dawn',
+    poemId: 'poem-before-dawn',
+    cartoonSrc: 'images/cartoon_rc_12.png',
+    accent: '#3d4a6b',
+    isArticleOfTheWeek: true,
+  },
+  {
     id: 'comfortable-cage',
     title: 'The Comfortable Cage and the Courage to Become',
     excerpts: [
@@ -14,7 +29,6 @@ const CHRONICLES = [
     cartoonSrc: 'images/cartoon_rc_11.png',
     newsletterImage: 'images/newsletter_rc_11.jpg',
     accent: '#6b4a2e',
-    isArticleOfTheWeek: true,
   },
   {
     id: 'friday-the-13th',
