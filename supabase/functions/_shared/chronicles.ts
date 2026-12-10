@@ -9,6 +9,16 @@ export type Chronicle = {
 
 export const CHRONICLES: Chronicle[] = [
   {
+    id: 'before-dawn',
+    title: 'Before Dawn: The Quiet War Between Intention and Comfort',
+    series: 'Relationship Chronicles 12',
+    excerpts: [
+      'Many of us fall asleep with ambitious plans for tomorrow, only to discover at sunrise that the comfort of the present can be far more persuasive than the promises we made the night before.',
+      'Waking early is both a source of frustration and an unexpected gift. It requires leaving warmth, rest, and familiarity in exchange for effort, uncertainty, and discipline. Yet within those quiet hours before the world awakens, we often find something increasingly rare: uninterrupted time, clarity of thought, and space to reconnect with ourselves.',
+      'The value of rising early is not found in perfection or productivity alone. It is found in the repeated choice to begin, even when motivation is absent. Through countless mornings of resistance, setbacks, and fresh starts, we gradually discover that discipline is not the enemy of freedom but one of its greatest sources. The struggle may never fully disappear, but neither do the small victories that accumulate with each dawn, quietly shaping the person we are becoming.',
+    ],
+  },
+  {
     id: 'comfortable-cage',
     title: 'The Comfortable Cage and the Courage to Become',
     series: 'Relationship Chronicles 11',
